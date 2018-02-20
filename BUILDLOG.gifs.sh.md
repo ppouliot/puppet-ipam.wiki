@@ -1,0 +1,2 @@
+docker run --rm -v /Users/Shared/src/puppet-ipam:/data asciinema/asciicast2gif -s 2 -t solarized-dark ./.wiki/json/buildlog-puppet-ipam-0.0.29-docker.json /.wiki/img/buildlog-puppet-ipam-0.0.29-docker.gif
+docker run --rm -v /Users/Shared/src/puppet-ipam:/data asciinema/asciicast2gif -s 2 -t solarized-dark ./.wiki/json/buildlog-puppet-ipam-0.0.29-vagrant.json /.wiki/img/buildlog-puppet-ipam-0.0.29-vagrant.gif
